@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="containor">
+        <h1> PASSWORD GENERATOR</h1>
+        <br>
+        <div class="dis">
+            <input style="width: 280px; height: 35px; background-color: yellow; font-size: large;" readonly placeholder="Password" class="display" data-passwordDisplay>
+            <button data-copy>
+                <span data-copyMsg></span>
+                <img src="./assets/image.png" alt="copy" width="25px" height="28px" >
+            </button>
+        </div>
+        <div class="cont">
+            <div class="length">
+                <p>Password Length</p>
+                <p data-lengthNumber>0</pdata-lengthNumber></p>
+            </div>
+
+            <input type="range" min="1" max="20" class="slider" step="1" data-lengthSlider>
+
+            <div>
+                <input type="checkbox" id="uppercase" >
+                <label for="upper" style="font-size: large; color: rgb(0, 13, 255);">Includes UpperCase Letters</label>
+            </div>
+            <div>
+                <input type="checkbox" id="numbers">
+                <label for="number" style="font-size: large; color: rgb(0, 13, 255);">Includes Number</label>
+            </div>
+            <div>
+                <input type="checkbox" id="lowercase">
+                <label for="lower" style="font-size: large; color: rgb(0, 13, 255);">Includes LowerCase Letters</label>
+            </div>
+            <div>
+                <input type="checkbox" id="symbols">
+                <label for="sym" style="font-size: large; color: rgb(0, 13, 255);">Includes Symbols</label>
+            </div>
+
+            
+            <div class="str">
+                    <p>Strength</p>
+                    <div class="indicator" data-indicator></div>
+            </div>
+            <div class="btn">
+                <button class="generateBtn" style="height: 40px; width: 300px; border-radius: 10px; background-color: aqua; font-size: larger; color: rgb(255, 55, 0);">GENERATE PASSWORD</button>
+            </div>
+    
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
